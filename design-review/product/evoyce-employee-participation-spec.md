@@ -1,5 +1,9 @@
 # eVoyce employee participation: feature definition
 
+## R3 correction contract
+
+Read the [workflow assurance specification](evoyce-workflow-assurance-spec.md) for the current draft keys, independent handling, review cycles, completion floor, directional experiments, distinct-colleague threshold, publication approval and offline behavior. These rules supersede looser prototype behavior described in the earlier walkthrough. The catalog remains 104 IDs, with 45 phone sections and 17 PC sections. R2 stays frozen for Antigravity; R3 is the corrective design branch.
+
 ## Product direction
 
 Gamification and crowdsourced solutions are core parts of the employee experience. Employees contribute to unresolved problems, collaborate across departments, receive visible credit, and earn both recognition and redeemable rewards. Team progress remains more prominent than individual rankings. Leaders can participate through Employee mode.
@@ -92,7 +96,7 @@ Show team accomplishments prominently. Proposed default: individuals see their o
 
 ## Scope and delivery implications
 
-This specifies ENG-01–06 and related ACT/ADM capabilities in the existing 94-item catalog; the feature-ID inventory is unchanged. Crowdsourcing and rewards move from optional enrichment to core product scope. The existing indicative roadmap needs re-estimation for this expanded commitment, particularly reward accounting, fulfillment, moderation, and challenge assessment.
+This specifies ENG-01–06 and related ACT/ADM capabilities in the existing 104-feature catalog; the feature-ID inventory is unchanged. Crowdsourcing and rewards move from optional enrichment to core product scope. The existing indicative roadmap needs re-estimation for this expanded commitment, particularly reward accounting, fulfillment, moderation, and challenge assessment.
 
 Proposed sequence: R0 settles eligibility, lifecycle, ownership, budgets, fulfillment, and measures; R1 establishes mobile discovery, proposals, decisions, recognition, and contribution tracking; R2 introduces bounded pilots and a controlled redeemable catalog with approvals/fulfillment; R3 expands cross-team challenges and repeatable improvement programs. R5 scales analytics and optimization. Rewards remain disabled for an organization until its policy, funding, and fulfillment are configured.
 

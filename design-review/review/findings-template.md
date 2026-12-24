@@ -1,3 +1,5 @@
+> R3 note: preserve the independent R2 reports. Apply the comparison rubric below to the frozen R2 baseline first, then record R3 corrective status separately using `review/claude-disposition.md`. Never rewrite original findings as though their authors rescored R3.
+
 # Required review format
 
 Reviewer: Claude / Google Antigravity

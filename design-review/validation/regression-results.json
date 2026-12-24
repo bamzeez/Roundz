@@ -1,0 +1,192 @@
+{
+  "results": [
+    {
+      "ids": [
+        "CL-001"
+      ],
+      "title": "Clinical source isolation in lists, details and timeline",
+      "status": "passed",
+      "evidence": "Morgan and Sam excluded from clinical sources; bounded delegated tasks are separate."
+    },
+    {
+      "ids": [
+        "CL-002",
+        "CL-011"
+      ],
+      "title": "Confidential identity and independent case ownership",
+      "status": "passed",
+      "evidence": {
+        "owner": "E022",
+        "eligible": [
+          "E022",
+          "E023"
+        ],
+        "masked": true
+      }
+    },
+    {
+      "ids": [
+        "CL-003",
+        "CL-007"
+      ],
+      "title": "Cross-department delegated task, return, substitution and verification",
+      "status": "passed",
+      "evidence": {
+        "task": "A201",
+        "owner": "E006",
+        "verifier": "E002",
+        "sourceRestricted": true
+      }
+    },
+    {
+      "ids": [
+        "CL-004",
+        "CL-009",
+        "CL-014",
+        "CL-020"
+      ],
+      "title": "Authoritative issue routing, per-person queues and PC parity",
+      "status": "passed",
+      "evidence": {
+        "issue": "I2002",
+        "receiver": "E004",
+        "action": "A124",
+        "status": "Awaiting verification",
+        "pcReadOnly": true
+      }
+    },
+    {
+      "ids": [
+        "CL-005"
+      ],
+      "title": "Versioned case closure, edit invalidation and clean reopen cycle",
+      "status": "passed",
+      "evidence": {
+        "cycle": 2,
+        "history": 1,
+        "immediateCloseBlocked": true
+      }
+    },
+    {
+      "ids": [
+        "CL-006"
+      ],
+      "title": "Employee and patient drafts restore identity, guide and notes",
+      "status": "passed",
+      "evidence": {
+        "drafts": [
+          "Jamie Lee",
+          "Morgan Davis",
+          "Patient A \u00b7 Room 302",
+          "Patient B \u00b7 Room 308"
+        ],
+        "restored": "Patient A \u00b7 Room 302"
+      }
+    },
+    {
+      "ids": [
+        "CL-007",
+        "CL-008",
+        "CL-014",
+        "CL-016"
+      ],
+      "title": "Independent assessment, clarification, higher-is-better and immutable failed pilot evidence",
+      "status": "passed",
+      "evidence": {
+        "assessor": "E001",
+        "direction": "increase",
+        "results": 2,
+        "status": "Verified"
+      }
+    },
+    {
+      "ids": [
+        "CL-008"
+      ],
+      "title": "Failed pilot can end without adoption and reopen ideas",
+      "status": "passed",
+      "evidence": "Failed evidence retained; problem reopened for ideas; ended action excluded from open work."
+    },
+    {
+      "ids": [
+        "CL-010",
+        "CL-017"
+      ],
+      "title": "Core completion gate, incomplete attempt and private captured recognition",
+      "status": "passed",
+      "evidence": {
+        "attempts": 1,
+        "recognition": "K707",
+        "visibility": "private"
+      }
+    },
+    {
+      "ids": [
+        "CL-012"
+      ],
+      "title": "Huddle escalation, explicit readout and linked next shift",
+      "status": "passed",
+      "evidence": {
+        "decision": "Facilities will inspect by next shift",
+        "nextShift": "H2002",
+        "sameAction": "A201"
+      }
+    },
+    {
+      "ids": [
+        "CL-013"
+      ],
+      "title": "Private case from draft copies reviewed source with confirmation",
+      "status": "passed",
+      "evidence": "Copied narrative is editable and requires explicit confirmation before private intake."
+    },
+    {
+      "ids": [
+        "CL-015"
+      ],
+      "title": "Offline blocks shared changes and queued sync updates receipt",
+      "status": "passed",
+      "evidence": "Queued employee form synced once; current receipt shows shared record ID."
+    },
+    {
+      "ids": [
+        "CL-018"
+      ],
+      "title": "Distinct-colleague threshold, acknowledged sanitized theme and dynamic recognition privacy",
+      "status": "passed",
+      "evidence": {
+        "distinct": 1,
+        "theme": "CH2001",
+        "privacyUpdated": true
+      }
+    },
+    {
+      "ids": [
+        "CL-019"
+      ],
+      "title": "Reward decline requires reason and releases reserved credits once",
+      "status": "passed",
+      "evidence": {
+        "status": "Declined",
+        "reason": "Retry"
+      }
+    },
+    {
+      "ids": [
+        "CL-021"
+      ],
+      "title": "Editable typography, touch targets, mobile width and all-screen navigation",
+      "status": "passed",
+      "evidence": {
+        "minimumInputSize": 16,
+        "width320": {
+          "phone": 288,
+          "scroll": 286,
+          "client": 286
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

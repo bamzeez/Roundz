@@ -1,0 +1,35 @@
+# Claude feedback disposition — R3
+
+Source: [Claude review PR #1](https://github.com/bamzeez/Roundz/pull/1), `review/claude-feedback` at `c0b26ffbbefd7b538e15d5ea09bfc8fd0d7f6eaa`. Baseline reviewed: R2 `523a0cbd38e654e7db9a6e087b3e5dca24036229`. Corrections live only on `codex/evoyce-claude-fixes`. R2 remains unchanged for Antigravity’s independent review; no feedback branch was merged.
+
+“Addressed” below means an interactive prototype correction and corresponding catalog/roadmap acceptance criteria. It does not mean server authorization, secure anonymity, native delivery or production reliability have been implemented. See [workflow assurance](../product/evoyce-workflow-assurance-spec.md) for conservative proposed defaults and explicit boundaries.
+
+| Finding | Disposition and observable change | Catalog acceptance | Validation |
+|---|---|---|---|
+| CL-001 | Addressed. Clinical scope applies to recent rounds, issue detail and source timelines; nonclinical leaders cannot open clinical sources. | ORG-02, MOB-06 | Morgan/Sam clinical negative tests; bounded tasks tested separately. |
+| CL-002 | Addressed at prototype level. Requested identity masking is visible and routine activity/message labels use Confidential reporter. Secure anonymous handling remains a production gate. | SPE-02, ORG-04 | Jamie reports with Mark implicated; Riley’s routine view masks reporter identity. |
+| CL-003 | Addressed. External-department owners can accept/complete bounded tasks without source access. | ACT-02/08, ORG-04 | Sam acts on A201 while its clinical source stays inaccessible; case task UI provides sanitized delegation. |
+| CL-004 | Addressed. Issue intake creates one shared record with receiving coordinator, reporter-filtered submissions and tracked handoff. | ACT-01/02, ENG-12 | Alex submits, Morgan receives, Sam cannot see Alex’s private submission list; PC reads the same state. |
+| CL-005 | Addressed. Content-version approvals and fresh reopen cycles prevent stale closure; history is retained. | GRV-08, ACT-04 | Findings edit invalidates delivery/approval; closed case reopens into an incomplete new cycle. |
+| CL-006 | Addressed within the session. Independent person/context drafts restore identity, guide, notes and coverage. | MOB-02, RND-04 | Jamie↔Morgan and Patient A↔B restoration. Durable recovery remains planned. |
+| CL-007 | Addressed. Named independent assessor/verifier, eligible substitution, owner reassignment and return-with-reason paths exist on phones. | ACT-04/08, ENG-05 | Accept→complete→return→resubmit→substitute→verify; owner-authored assessment has another named assessor. |
+| CL-008 | Addressed. Result/evidence history is append-only; measures support increase/decrease; pilots can extend/end without adoption. | ENG-05, ACT-05 | Failed 7 result retained before successful 9; failed seeded pilot ends and problem reopens for ideas. |
+| CL-009 | Addressed. Today attention and Inbox share authoritative next-person work; reporter updates and named verifier tasks are included. | MOB-03, ENG-12 | Receiving issue and subsequent independent-verification queues checked across people. |
+| CL-010 | Addressed. Captured appreciation creates a real recipient-aware recognition record; approved nominee sees an Inbox result. | RND-06, ENG-03/10/12 | Jamie receives private captured appreciation; approved nominee path covered in supplemental regression. |
+| CL-011 | Addressed. Reporter and implicated people cannot work/own/approve their case; configured independent fallback handlers provide coverage. | ORG-04, GRV-05, SPE-03 | Jamie reporter/Mark recusal excludes both from handling; domain specialists remain eligible. |
+| CL-012 | Addressed. Different receiving facilitator, explicit decision/owner, retained readout and next-shift links; signal success removes the stale composer history entry. | HUD-04/05/07 | Escalation self-accept blocked; receiving decision and linked next shift tested; UI signal submits once. |
+| CL-013 | Addressed. Reviewed rounding content is copied into editable restricted intake with explicit source-copy confirmation. | GRV-01, PAT-06 | Source summary sentinel and required confirmation shown on intake. |
+| CL-014 | Addressed. Author clarification reply/resubmit, issue-attached suggestions and mobile bounded case-action creation are available. | ENG-05, ACT-02/08, GRV-06 | Clarification resubmission checked; UI/model checks cover suggestion and delegated case action. |
+| CL-015 | Addressed for the defined simulation boundary. Other shared operational writes are blocked offline; queued employee-form receipts reconcile after sync. | MOB-05, ENG-12 | Offline issue/private intake/reward rejection and queued recognition sync without stale receipt. |
+| CL-016 | Addressed. Author addenda receive no collaboration award; distinct contributor identities and award keys prevent duplicate attribution. | ENG-04/05/13 | Author refinement leaves credits unchanged and creates no author collaborator. |
+| CL-017 | Addressed with documented default. Core-topic coverage and reviewed summary gate completion; incomplete attempts require a note and get no cadence credit. | RND-07, PAT-03 | Zero-core save disabled; unavailable attempt saved separately; completed reviewed round follows normal cadence rules. |
+| CL-018 | Addressed. Monthly distinct-colleague aggregation, acknowledgment, sanitized preview/confirmation and current recognition privacy apply. | ENG-07/09/14 | Three entries by one author count once; pre-ack/verbatim publication blocked; private preference removes public story. |
+| CL-019 | Addressed. Decline reason is required and displayed; reserved credits release once. | ENG-04/13 | Missing reason rejected; reasoned decline restores balance; retry cannot double-refund. |
+| CL-020 | Addressed. PC issues/reports read shared phone records and do not perform operational assignment/closure. R1 private intake now depends on independent routing and minimum reporter response. | ACT-01, SPE-03/04, GRV-01/05 | Shared issue parity and hidden PC save; roadmap sequencing explicitly revised. |
+| CL-021 | Addressed. Effective editable text is 16px throughout mobile, summary/checkbox rows are 44px, and specs/backlog agree on 104 features. | MOB-04, ADM-09 | Computed field styles, visible touch rows, 320/390px reflow, 104 unique catalog/CSV IDs. |
+
+## Review and test evidence
+
+[Regression results](../validation/regression-results.json) record the corrected cross-person/state cases; [UI results](../validation/ui-results.json) record mobile scanning and real control interactions. Validation notes distinguish model-driven transition checks from browser clicks. These results are repeatable checks of fictional in-memory behavior, not independent user research or production-security certification. The original reviewer scorecard is not rewritten as though Claude rescored R3.
+
+Antigravity should complete the initial independent review against frozen R2. Compare that report with this correction log afterward; do not substitute R3 silently or erase R2 findings.

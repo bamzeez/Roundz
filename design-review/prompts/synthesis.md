@@ -1,3 +1,5 @@
+> R3 note: preserve the independent R2 reports. Apply the comparison rubric below to the frozen R2 baseline first, then record R3 corrective status separately using `review/claude-disposition.md`. Never rewrite original findings as though their authors rescored R3.
+
 # Prompt for reconciling the two reviews
 
 Review the completed Claude and Google Antigravity reports against the same eVoyce R2 package. Preserve each original finding ID and its evidence. Do not treat model agreement or a majority vote as proof.

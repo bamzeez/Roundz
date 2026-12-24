@@ -1,5 +1,9 @@
 # Exploring the connected eVoyce prototype
 
+## R3 correction contract
+
+Read the [workflow assurance specification](evoyce-workflow-assurance-spec.md) for the current draft keys, independent handling, review cycles, completion floor, directional experiments, distinct-colleague threshold, publication approval and offline behavior. These rules supersede looser prototype behavior described in the earlier walkthrough. The catalog remains 104 IDs, with 45 phone sections and 17 PC sections. R2 stays frozen for Antigravity; R3 is the corrective design branch.
+
 ## What is included
 
 The updated prototype combines the existing employee/clinician/patient rounding and cadence views with a central create hub, protected case intake and work queues, mobile investigation/response approval/closure, safety huddles, shared actions, tier escalation, readback, and desktop policies/reports. It illustrates representative workflows from the 104-feature catalog; the roadmap describes the production build.
@@ -8,7 +12,7 @@ All operational work is on the phone. Desktop configuration and reports remain u
 
 ## Roundz-inspired employee experience
 
-Start in Alex Chen’s Employee view. Feed shortcuts open **My Team**, **Needs your input**, and **Learning**. The drawer also opens team feedback, nominations, Inbox, preferences, and contribution history through Progress. The footer retains its existing five positions. The updated mockup is `evoyce-employee-experience.html`; existing preview aliases include the expansion too. The original R1 review ZIP remains a frozen older snapshot.
+Start in Alex Chen’s Employee view. Feed shortcuts open **My Team**, **Needs your input**, and **Learning**. The drawer also opens team feedback, nominations, Inbox, preferences, and contribution history through Progress. The footer retains its existing five positions. The updated mockup is `mockup/evoyce.html`; existing preview aliases include the expansion too. The original R1 review ZIP remains a frozen older snapshot.
 
 1. **My Team:** inspect IT Support’s purpose and shared progress; switch Overview / Work / People. Find another team using the directory, open a challenge, and use app Back to retain the originating context.
 2. **Needs your input:** switch My Team / All Teams, filter Following, or search. Each card explains relevance, names an owner and next review, and enters the existing proposal/pilot workflow.

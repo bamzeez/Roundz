@@ -46,6 +46,10 @@ These are public-document findings, not exhaustive vendor capability audits. “
 
 The current catalog has **104 feature IDs**. The Roundz-inspired additions are team profiles, relevant contribution opportunities, structured team feedback, governed nominations, optional learning, actionable Inbox, source-linked contribution history, and personal preferences. See the [employee experience specification](evoyce-employee-experience-spec.md) for workflows, privacy boundaries, mobile/PC responsibilities, and acceptance scenarios. Android/iOS delivery is an explicit platform workstream; this browser mockup is not a native build.
 
+## Corrective design baseline — R3
+
+This revision addresses Claude’s CL-001–021 review of the frozen R2 snapshot. The inventory remains **104 feature IDs**; stronger acceptance rules refine existing features rather than inflate the count. See [workflow assurance](evoyce-workflow-assurance-spec.md) and the [finding dispositions](../review/claude-disposition.md). R2 remains unchanged on `codex/evoyce-design-review` for Antigravity’s independent review. Prototype release R3 is a design snapshot, distinct from roadmap delivery wave R3. Existing vendor research is carried forward, not a new competitive audit.
+
 ## Catalog legend
 
 **P0:** required for a safe, useful release of the named workflow. **P1:** differentiation or scale. **P2:** later optimization. Release waves are defined in the roadmap: **R0** foundations; **R1** connected mobile pilot; **R2** governed case management; **R3** tiered safety execution; **R4** ambient assistance; **R5** enterprise learning and scale. “P0 / R2” means essential before the case-management release, not a claim that it ships in the first pilot.
@@ -55,10 +59,10 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 | ID | Feature and expected behavior | Priority / release |
 |---|---|---|
 | MOB-01 | Complete phone workflows for staff, leaders, investigators, facilitators, and approvers; no operational step requires a desktop. Validate intake, triage, evidence review, assignment, response approval, huddle completion, and readback on 320–430px screens. | P0 / R1–R3 |
-| MOB-02 | Compact role-aware footer, right-hand drawer, contextual back, preserved drafts/search/scroll, and a central create menu. Return to the exact originating work list after a drill-down. | P0 / R1 |
-| MOB-03 | A prioritized personal work queue combining owned actions, relevant rounding, policy deadlines, huddle preparation, and readbacks. Keep monthly employee expectations and active patient stays distinct. | P0 / R1 |
-| MOB-04 | Accessible operation: screen readers, clear focus, non-color status, adjustable text, reduced motion, 44px effective targets, high contrast, and hidden scrollbar chrome with native scrolling retained. | P0 / R1 |
-| MOB-05 | Offline drafts and explicit pending-sync state; idempotent retries and conflict resolution. Sensitive data is cached only where policy permits. Server receipt, not a local tap, establishes successful submission. | P0 / R2 |
+| MOB-02 | Preserve independent drafts by actor, person or patient stay, guide and context, including notes, consent, prompt coverage and input method. Back returns to the originating list; switching people never replaces another draft. Compact mode-aware footer, right drawer and central create remain. | P0 / R1 |
+| MOB-03 | One authoritative next-person work queue powers Today attention and Inbox: ownership acceptance, completion, independent verification, intake routing, case approval, clarification and receiving-tier acceptance. Counts, permissions and destinations derive from the same records. Keep employee monthly cadence separate from active patient stays. | P0 / R1 |
+| MOB-04 | Accessible mobile operation with effective 16px editable text across every workflow, 44px effective summary/checkbox/action targets, screen-reader labels, visible focus, non-color state, reduced motion and native scrolling without scrollbar chrome. Validate 320–430px phones and large text. | P0 / R1 |
+| MOB-05 | Explicit local draft, queued, sending, received and failed states with idempotent retries, conflict resolution and current receipts after sync. Unsupported offline writes must be blocked consistently. Server receipt establishes success; sensitive caching requires approved device policy. | P0 / R1–R2 |
 | MOB-06 | Fast context search by authorized employee, clinical role, department, patient alias/room, ward/unit, case, or action. Search results and counts obey the same access rules as detail screens. | P0 / R1 |
 | MOB-07 | Push and in-app inbox with delivery/acknowledgment state, shift-aware batching, delegated coverage, and quiet hours. Immediate safety escalation has an established human channel rather than reliance on push alone. | P0 / R2–R3 |
 | MOB-08 | Shared-device protection, short idle lock, deliberate account switching, session revocation, managed attachments, and sensitive notification redaction. | P0 / R1 |
@@ -69,9 +73,9 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 | ID | Feature and expected behavior | Priority / release |
 |---|---|---|
 | ORG-01 | Model organization → hospital → ward → nursing unit; separately model departments, cost centers, employee reporting lines, and clinician classifications. Support staff who span several locations. | P0 / R0–R1 |
-| ORG-02 | Assign patient rounding explicitly to leaders overseeing designated clinical units. Nonclinical leaders receive employee rounding without patient work lists or launch paths. | P0 / R1 |
+| ORG-02 | Clinical unit responsibility gates patient launches, census, recent conversations, receipts, issue detail, search, timelines and counts. Nonclinical leaders cannot read clinical sources; separately delegated bounded operational tasks confer no source access. | P0 / R1 |
 | ORG-03 | Direct, indirect, matrix, delegated, and temporary reporting relationships with effective dates; preserve history when a manager changes. | P0 / R1–R2 |
-| ORG-04 | Capability-based case access by domain, assignment, conflict rules, location, and need to know. HR, patient relations, safety, and platform administration are distinct privileges. | P0 / R0–R2 |
+| ORG-04 | Capability-based access by domain, assignment, conflict, location and artifact. Reporters and implicated people cannot own, investigate or approve their own case. Route to at least two eligible independent handlers or disclose a failed handoff. Platform administration does not grant case access. | P0 / R0–R2 |
 | ORG-05 | Time-bound absence coverage and delegation with recipient acceptance and audited scope; preserve the original responsibility record. | P1 / R2 |
 | ORG-06 | Validated imports, preview/error handling, duplicate and cycle detection, inactive records, stay identifiers, admission/discharge timestamps, and reconciliation against authoritative feeds. | P0 / R1–R2 |
 
@@ -84,8 +88,8 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 | RND-03 | Explain every due item: governing policy, window, last qualifying round, next deadline, and responsibility. “To do this month” includes only deadlines falling in the current month. | P0 / R1 |
 | RND-04 | Compact prompt carousel with question number, next/back, and explicit coverage marking; retain typed responses and listening context when navigating. | P0 / R1 |
 | RND-05 | Separate support/development guides for direct reports and themes/sharing-agreement guides for indirect reports; apply clinician and group guides deliberately. | P0 / R1 |
-| RND-06 | Shared commitments, employee acknowledgment, follow-up dates, safe recognition, and a private manager note area with explicit visibility. | P0 / R1–R2 |
-| RND-07 | Required review and completion definition; drafts, timer duration, and unreviewed AI notes cannot satisfy cadence. Group attendance never silently fulfills individual rounding. | P0 / R1 |
+| RND-06 | Reviewed commitments, sharing agreement, follow-up dates and private notes with explicit visibility. Captured appreciation creates a real source-linked recognition record, honors recipient preferences and excludes protected context. | P0 / R1–R2 |
+| RND-07 | A qualifying completed conversation requires a reviewed summary and configured core-topic coverage; human confirmation remains mandatory. Drafts, time recorded, unreviewed AI text, declined/unavailable attempts and group attendance never automatically satisfy individual cadence. | P0 / R1 |
 | RND-08 | New hire, return-to-work, transfer, development, and stay-interview programs; personalized nudges subject to configured policy and the employee’s work context. | P1 / R3–R5 |
 
 ### D. Patient experience rounding
@@ -94,7 +98,7 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 |---|---|---|
 | PAT-01 | Authorized census grouped by hospital/ward/unit, populated from admission/discharge/transfer data; show new, not-yet-seen, seen, unavailable, and discharge-priority states. | P0 / R1–R2 |
 | PAT-02 | Stay-based denominator with shared leader credit; a new admission creates a new requirement, and transfers retain the configured stay-level policy. | P0 / R1 |
-| PAT-03 | Record declined, sleeping, unavailable, interpreter needed, and other exceptions without falsely marking a completed visit; reschedule with an owner. | P0 / R1 |
+| PAT-03 | Record declined, asleep, unavailable and interpreter-needed attempts with a revisit note and responsibility, without awarding completed-stay credit. Keep attempts separate from completed leader visits and support explicit revisit scheduling. | P0 / R1 |
 | PAT-04 | Experience/service-recovery guides covering comfort, communication, responsiveness, environment, appreciation, and agreed next update. | P0 / R1 |
 | PAT-05 | Link service requests to the owning department, preserve care-workspace details, and show acknowledgment, expected update, and verified recovery. | P0 / R1–R2 |
 | PAT-06 | Explicit reviewed conversion of a concern into a complaint/grievance or safety report, carrying only approved context and a protected source link. | P0 / R2 |
@@ -105,27 +109,27 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 
 | ID | Feature and expected behavior | Priority / release |
 |---|---|---|
-| ACT-01 | A stable action ID and source chain across a round, huddle, service issue, case, and improvement task. Linking does not merge access or duplicate task counts. | P0 / R1 |
-| ACT-02 | Severity, receiving team, named owner, due time, next communication time, acceptance, reassignment, and absence coverage. Required ownership for high-priority work. | P0 / R1 |
+| ACT-01 | A stable action ID links rounds, huddles, operational issues, private cases and improvements. A submitted issue is an authoritative record with reporter, receiving coordinator, state and history. Lists and PC reports use that record; linking does not merge access or double-count work. | P0 / R1 |
+| ACT-02 | Receiving team, accountable owner, due time, communication commitment, acceptance and reassignment. Delegated owners can read and accept a reviewed bounded task outside their source department without reading private narratives. Unknown-department intake has a named routing fallback. | P0 / R1 |
 | ACT-03 | Policy-based routing and escalation with accepted handoffs. The sending owner remains accountable until the receiving owner accepts. | P0 / R2 |
-| ACT-04 | Clear distinction between resolved, independently verified, communicated, and closed; allow reopening with reason. | P0 / R2 |
+| ACT-04 | Separate completion, independent verification, communication and closure. Name an eligible verifier excluding the implementer and other relevant conflicts; support phone-based reasoned return and substitute reviewer/owner paths. Reopening preserves prior evidence and requires fresh applicable checks. | P0 / R1–R2 |
 | ACT-05 | Evidence attachments, before/after checks, source notes, and communication records; immutable audit entries for material changes. | P0 / R2 |
 | ACT-06 | Duplicate suggestions with human-confirmed linking; maintain independent patient/staff records and avoid revealing restricted matches. | P1 / R3 |
 | ACT-07 | Operational service integrations such as facilities, IT, housekeeping, food service, and existing ticketing; explicit status mapping, external IDs, and reconciliation failures. | P1 / R2–R3 |
-| ACT-08 | My actions and team actions on the phone, including acknowledgment, updates, ownership acceptance, completion evidence, and verification. | P0 / R1–R2 |
+| ACT-08 | Phone My actions and team work support acceptance, completion evidence, named independent verification, return with reason and reassignment. Every next-person handoff appears in that person’s actionable Inbox, including external-department delegated owners. | P0 / R1–R2 |
 
 ### F. Complaints and patient grievances
 
 | ID | Feature and expected behavior | Priority / release |
 |---|---|---|
-| GRV-01 | Intake from staff phone, patient/family phone, rounding, service issue, call, letter, or external referral; preserve original channel and received timestamp. | P0 / R1–R2 |
+| GRV-01 | Private intake preserves original channel, received timestamp and protected source link. Conversion from a rounding draft previews editable copied context and requires explicit approval; no silent copy or blank-source promise. Minimum safe independent handling and reporter follow-up ship with intake. | P0 / R1–R2 |
 | GRV-02 | Human-confirmed classification: service request, complaint, formal grievance, safety event, or employee-relations matter. Document reclassification reasons and route changes. | P0 / R2 |
 | GRV-03 | Patient/stay and representative relationship, preferred communication channel, accessibility/language needs, issue categories, location, and requested remedy. | P0 / R2 |
 | GRV-04 | Versioned acknowledgment, response, update, and investigation clocks by organization policy/jurisdiction; support business calendars, holidays, extensions, and auditable pause reasons. No universal legal deadline is hardcoded. | P0 / R2 |
-| GRV-05 | Restricted case team, lead investigator, conflict/recusal rules, consultation access, and supervisor escalation; platform admin does not gain narrative access automatically. | P0 / R2 |
+| GRV-05 | Restricted case team with reporter/implicated-person recusal, independent owner and response approver, artifact grants and fallback coverage. Assignment validates eligibility and notifies the receiving person; administrator status alone never opens a narrative. | P0 / R1–R2 |
 | GRV-06 | Phone investigation workspace: chronology, interviews, documents, findings, linked actions, review checkpoints, and independent verifier. | P0 / R2 |
 | GRV-07 | Response templates with factual review, approval, actual delivery evidence, and acknowledgment preferences. AI may assist drafting but cannot send or determine the outcome. | P0 / R2–R4 |
-| GRV-08 | Closure gate requiring required investigation work, approved response, communication evidence, and accountable closure; dissatisfied/reopened cases preserve the complete earlier record. | P0 / R2 |
+| GRV-08 | Versioned review cycles: changed findings or response invalidate approval and delivery; reopen requires a reason, archives the earlier response/evidence and starts fresh acknowledgment, findings, approval, delivery and closure checks. Verify applicable actions before closure. | P0 / R2 |
 | GRV-09 | Reimbursement/remedy approvals, recurring grievance linkage, external-agency referrals, and defensible case export with access audit. | P1 / R3–R5 |
 | GRV-10 | Regulatory/quality reporting templates configured and approved by the organization; report performance against policy rather than claiming the software alone guarantees compliance. | P0 / R2 |
 
@@ -134,9 +138,9 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 | ID | Feature and expected behavior | Priority / release |
 |---|---|---|
 | SPE-01 | Private employee concern intake distinct from the public operational feed, including workplace relations, conduct, fairness, wellbeing, and safety concerns. | P0 / R1–R2 |
-| SPE-02 | Identified, confidential, and anonymous options with plain-language differences; secure follow-up channel where policy allows. Never promise absolute anonymity beyond implemented controls. | P0 / R2 |
-| SPE-03 | Bypass a manager who is implicated; route to an independent case team. Recusal removes access to content, search hits, notifications, exports, and identifying aggregates. | P0 / R2 |
-| SPE-04 | Reporter-visible receipt, status, next-update commitment, safe messages, outcome summary where appropriate, and reopen/appeal route. | P0 / R2 |
+| SPE-02 | Explain identified, confidential and truly anonymous routes separately. Confidentiality requests visibly mask identity in ordinary worker timelines and messages; designated identity access is separately authorized/audited. Secure anonymous follow-up is unavailable until identity, metadata and reply controls are implemented and reviewed. | P0 / R1–R2 |
+| SPE-03 | Implicated-manager bypass and reporter recusal are prerequisites to accepting private reports, not a later enhancement. Choose eligible independent owner/approver with fallback coverage; recusal applies to content, metadata, notifications, search, export and identifying aggregates. | P0 / R1–R2 |
+| SPE-04 | Ship receipt, safe status, acknowledgment/next-update commitment, secure messages and a human fallback with private intake. Governed outcome, reopen/appeal and broader case lifecycle follow in R2. Reporter updates link to the authorized case and exclude investigator-only work. | P0 / R1–R2 |
 | SPE-05 | Separation of reporter communications, investigator work product, witness details, and approved summaries; explicit access grants by artifact. | P0 / R2 |
 | SPE-06 | No public feed posts, recognition points, leaderboards, or team penalties from private reporting volume or case outcome. Track retaliation concerns through an independent route. | P0 / R1–R2 |
 
@@ -147,10 +151,10 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 | HUD-01 | Shift/unit/department huddles, recurring schedules, facilitator and backup, participant scope, and tier relationships. Nonclinical departments can run relevant safety/operational huddles. | P0 / R1–R3 |
 | HUD-02 | A phone huddle board covering unresolved items, new risks, staffing/readiness, environment/equipment, learning, and recognition; configurable agenda. | P0 / R1 |
 | HUD-03 | Live or asynchronous contribution with severity, operational context, owner, due time, and a confidential-report alternative. Prevent patient/HR narratives from being posted to broad huddle audiences. | P0 / R1–R2 |
-| HUD-04 | Carry forward unresolved actions with their original owner, age, and source; distinguish new from recurrent signals without creating duplicate actions. | P0 / R1 |
-| HUD-05 | Tier 1 → tier 2 → enterprise escalation, explicit receiving acknowledgment, retained local responsibility until acceptance, and return of decisions to the originating team. | P0 / R3 |
+| HUD-04 | Prepare the next shift by linking unresolved action IDs with original age, owner and evidence. Retrying carry-forward or returning after signal submission creates neither duplicate signals nor duplicate tasks. | P0 / R1 |
+| HUD-05 | Tier escalation retains sending accountability until a different eligible receiving facilitator accepts, records the receiving decision and names the accountable owner. Return decisions to the origin; source and receiving state remain traceable. | P0 / R3 |
 | HUD-06 | Huddle completion requires agenda review and owner/due time for high-priority risks. Open actions can outlive the meeting; ending a huddle does not close those actions. | P0 / R1–R3 |
-| HUD-07 | Approved shift readout, attendance/contribution state, readback acknowledgment, missed-shift digest, and delegated acknowledgment rules. | P0 / R3 |
+| HUD-07 | A shift readout records agreed decisions, risks, unresolved action IDs, owners and next updates, alongside contribution/readback states. Staff can acknowledge on phones; next-shift carry-forward keeps work open until independently verified. | P0 / R3 |
 | HUD-08 | Connect a safe huddle item to an operational action or restricted case through explicit review; only the permitted summary is visible across the boundary. | P0 / R2–R3 |
 | HUD-09 | Emergency routing distinguishes “use the established immediate response channel” from routine app submission; show delivery/ownership state and never imply an unacknowledged notification is a response. | P0 / R1 |
 | HUD-10 | Huddle effectiveness reporting: recurrence, time to accepted ownership, action aging, readback coverage, and verified prevention work, not just number of meetings. | P1 / R3 |
@@ -174,16 +178,16 @@ The current catalog has **104 feature IDs**. The Roundz-inspired additions are t
 |---|---|---|
 | ENG-01 | A compact phone feed of authorized operational updates, unresolved challenges, solution proposals, and safe recognition; relevance by department, role, and followed topics. | P0 / R1 |
 | ENG-02 | Follow/support/contribute to unresolved challenges originating in issues, rounding themes, or huddles. Link proposals and shared follow-through; publish reasoned decisions and You said / We did updates. Popularity informs discussion rather than deciding resolution. | P0 / R1–R2 |
-| ENG-03 | Recognition for individuals, teams, and departments; honor recognition preferences, configurable values, review when necessary, patient-detail checks, and visibility controls. | P0 / R1 |
-| ENG-04 | Team-first contribution points, badges, milestones, and separately tracked redeemable reward credits; configurable awards, catalog, eligibility, budgets, approvals, reservation/fulfillment/refunds, audit history, caps, and opt-out from public ranking. | P0 / R1–R3 |
-| ENG-05 | Crowdsourced solution lifecycle: submit and collaborate → assess with explanation → pilot with measures → implement → independently verify → credit contributors. Preserve authorship through merging; constructive unselected ideas may earn eligible contribution credit. | P0 / R1–R3 |
+| ENG-03 | Source-linked individual/team/department appreciation honors current recipient privacy and showcase preferences in creation, feeds, history, Inbox and reports. Round-captured appreciation uses the same recognition records and credit policy; private context is never copied automatically. | P0 / R1 |
+| ENG-04 | Team-first points, badges and milestones with separately reserved/redeemed credits; policy-controlled awards, stock, budgets, independent approvals, fulfillment and refunds. Declines require a visible reason; retries release reservations once. Author edits never earn collaboration bonuses. | P0 / R1–R3 |
+| ENG-05 | Submit/refine, independently assess, clarify/reply/resubmit, pilot, implement and independently verify. Configure increase/decrease measures; retain every result and evidence entry. Failed pilots can extend or end without adoption and reopen ideas. Independent assessor/verifier substitutes and distinct contributor credit prevent dead ends and self-review. | P0 / R1–R3 |
 | ENG-06 | Keep protected reporting and safety disclosure independent of popularity or rewards. Exclude private report volume/outcomes, silence, duplicate activity, and superficial closure speed from incentives; sanitize challenges separately and preserve source permissions. | P0 / R1 |
-| ENG-07 | Team/department profiles with purpose, receiving lead, compact directory, authorized work, shared improvement goals, and permitted recognition. Preserve organizational/reporting/unit distinctions and suppress undersized feedback aggregates. | P0 / R1 |
+| ENG-07 | Team profiles separate department membership from clinical unit responsibility. Safe work and recognition accompany team progress; monthly service trends require the configured number of distinct contributors, with one latest response per contributor rather than repeat-submission volume. | P0 / R1 |
 | ENG-08 | Needs your input: relevant authorized challenges with explanation of department relevance, owner, state, next review, search/follow filters, and the correct propose/refine/pilot action. Preserve originating search, filters, and scroll. | P0 / R1 |
-| ENG-09 | Constructive identified team-service feedback with explicit author/receiving-lead visibility, topic, helpful/improvement signal, response/next update, and a distinct protected-report route. A separately reviewed sanitized theme can become a challenge; no public ratings or feedback-volume points. | P1 / R2–R3 |
-| ENG-10 | Award nominations with specific examples, configurable independent reviewers, sender/nominee recusal, duplicate controls, reasoned decisions, and mobile review queues. No points for nomination volume; respect recipient visibility and showcase preferences. | P1 / R2 |
+| ENG-09 | Private identified service feedback is visible only to author and receiving lead. Acknowledge/respond before separately drafting, previewing and confirming a sanitized organization-visible challenge. Never publish the private narrative verbatim; aggregates use distinct colleagues in a defined window and feedback volume earns no points. | P1 / R2–R3 |
+| ENG-10 | Independent award nominations exclude sender/nominee from review; retain reasoned decisions, duplicate controls and configurable reviewers. Approved nominees receive their own authorized Inbox update and result; private preferences govern any public showcase. No points for nomination volume. | P1 / R2 |
 | ENG-11 | Optional source-linked microlearning with short untimed questions, feedback/explanations, resume, versioned attempts, and once-per-version completion awards. No speed ranking or implied clinical competency; PC content authoring and mobile participation. | P1 / R3 |
-| ENG-12 | One actionable Inbox for decisions, ownership, feedback, recognition, nominations, learning, and reward states. Per-user unread controls; exact-record or relevant-queue destinations; rechecked source access, redacted protected previews, and Android/iOS deep-link recovery. | P0 / R1–R3 |
+| ENG-12 | Authoritative actor-specific Inbox includes new issue receivers, delegated task owners, independent verifiers, case reporters/approvers, clarification authors, nominees, recognition, optional learning and rewards. Today uses the same next-person queue. Status changes create accurate updates with access-checked destinations. | P0 / R1–R3 |
 | ENG-13 | Explainable contribution history linking each award to its reason, source, policy version, and reviewer. Separate earned points from available/reserved/redeemed credits; retain reward costs and historical award references through policy changes. | P0 / R2 |
 | ENG-14 | Personal relevance, routine channel/digest, local quiet hours, private-recognition preferences, and public-showcase opt-out. Honor recipient preferences, avoid unnecessary alerts, and distinguish routine delivery choices from required organizational escalation. | P0 / R1–R3 |
 
@@ -201,7 +205,7 @@ Detailed behavior, proposed policy defaults, reward/redemption states, and desig
 | ADM-06 | Huddle/action reports linked to operational outcomes, cross-unit recurrence, accepted escalations, and verified completion. | P0 / R3 |
 | ADM-07 | Privacy-safe aggregation, small-cell suppression, access-aware drill-down, approved exports, and metric definitions with denominators and data-quality flags. | P0 / R2–R3 |
 | ADM-08 | Sandbox policy preview, permission simulation, draft/approve/publish, effective dates, impact analysis, and rollback. | P1 / R2–R5 |
-| ADM-09 | PC employee-experience administration: team purpose/leads, values/award caps, independent nomination reviewers, feedback aggregation rules, versioned lesson content and awards, and scoped participation/outcome reports with explicit denominators. Operational review and responses remain on mobile. | P0 / R1–R3 |
+| ADM-09 | PC configuration for team purpose/leads, recognition values/caps, distinct-colleague feedback minimum, nomination reviewers, versioned lessons and descriptive reports. Configure operational assessor/verifier pools, domain-specific independent case fallback teams and unknown-department intake ownership. Operational decisions remain on phones. | P0 / R1–R3 |
 
 ### L. Integration, reliability, and trust
 

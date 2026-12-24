@@ -1,5 +1,9 @@
 # Current product baseline
 
+## R3 correction contract
+
+Read the [workflow assurance specification](evoyce-workflow-assurance-spec.md) for the current draft keys, independent handling, review cycles, completion floor, directional experiments, distinct-colleague threshold, publication approval and offline behavior. These rules supersede looser prototype behavior described in the earlier walkthrough. The catalog remains 104 IDs, with 45 phone sections and 17 PC sections. R2 stays frozen for Antigravity; R3 is the corrective design branch.
+
 ## R2 snapshot
 
 This snapshot includes the [employee experience expansion](evoyce-employee-experience-spec.md): My Team, contribution opportunities, team-service feedback, recipient-aware recognition/nominations, versioned optional learning, actionable Inbox, preferences, and source-linked history. All user operations target Android/iOS phones; the PC portal is administration/reporting. The new mobile forms use 16px editable text; legacy form roles remain as described below and should be evaluated for consistency/usability. Policy values remain illustrative.

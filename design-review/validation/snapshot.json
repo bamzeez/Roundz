@@ -1,10 +1,12 @@
 {
-  "snapshot": "eVoyce design review R2",
-  "branch": "codex/evoyce-design-review",
-  "builtAt": "2026-12-24T03:34:03.565587+00:00",
-  "sourceSha256": "39312b0911dec955223799de62174cfbc785da8a0d07d8afcb6749a266e17bc5",
-  "sourceBytes": 584675,
-  "fictionalDataAsOf": "2026-10-30",
+  "snapshot": "eVoyce R3 \u2014 Claude corrections",
+  "branch": "codex/evoyce-claude-fixes",
+  "baselineBranch": "codex/evoyce-design-review",
+  "baselineCommit": "523a0cbd38e654e7db9a6e087b3e5dca24036229",
+  "baselineLocalSourceUnchanged": true,
+  "builtAt": "2026-12-24T16:36:53.382827+00:00",
+  "sourceSha256": "540d0e101fc7c94a7fee7f60f5361de8984f86b45bdaa414f6d0efac2e35f67b",
+  "sourceBytes": 667438,
   "mobileScreens": [
     "my-team",
     "team-directory",
@@ -72,14 +74,40 @@
     "employee-insights"
   ],
   "featureIds": 104,
-  "scenarios": 24,
-  "iconLibrary": "Lucide 1.8.0",
-  "exportChanges": [
-    "Locally bundled icons; no icon network dependency",
-    "Ignore saved host state on reload for a repeatable initial view",
-    "Optional host/CDN helpers removed; supplementary tooltips use native browser titles; accessible product controls retained"
+  "sharedScenarios": 24,
+  "originalFindingsAddressed": [
+    "CL-001",
+    "CL-002",
+    "CL-003",
+    "CL-004",
+    "CL-005",
+    "CL-006",
+    "CL-007",
+    "CL-008",
+    "CL-009",
+    "CL-010",
+    "CL-011",
+    "CL-012",
+    "CL-013",
+    "CL-014",
+    "CL-015",
+    "CL-016",
+    "CL-017",
+    "CL-018",
+    "CL-019",
+    "CL-020",
+    "CL-021"
   ],
+  "primaryRegressionGroups": 15,
   "nativeBuild": false,
+  "productionSecurityImplemented": false,
   "persistentStorage": false,
-  "productionRepositorySourceIncluded": false
+  "fictionalDataAsOf": "2026-10-30",
+  "browser": "Google Chrome via Playwright 1.62.1",
+  "exportChanges": [
+    "Official renderer wrapper, then locally bundled Lucide icons",
+    "Saved host state ignored for repeatable initial view",
+    "Host/CDN helper replaced with native supplemental titles; product controls retained",
+    "No external runtime requests observed"
+  ]
 }

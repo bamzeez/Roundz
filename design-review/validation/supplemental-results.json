@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "approvedNomineeResult": true,
+  "delegatedCaseTask": "A124",
+  "caseSourceRestricted": true,
+  "issueSuggestions": 1,
+  "independentCoverage": {
+    "assessor": "E004",
+    "owner": "E005",
+    "verifier": "E002"
+  },
+  "drawerRetainedUntilX": true
+}

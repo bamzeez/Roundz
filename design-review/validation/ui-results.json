@@ -1,0 +1,22 @@
+{
+  "errors": [],
+  "overflow": [],
+  "scannedMobileScreens": 45,
+  "widths": [
+    320,
+    390
+  ],
+  "themePublication": true,
+  "signalCount": 1,
+  "actionCompletion": true,
+  "touchRows": [
+    {
+      "label": "Rounding plan1 due this month",
+      "height": 67.1875
+    },
+    {
+      "label": "Follow-up work1 service issues \u00b7 2 other actions",
+      "height": 67.1875
+    }
+  ]
+}

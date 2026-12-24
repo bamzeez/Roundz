@@ -1,50 +1,34 @@
-# eVoyce design review — R2
+# eVoyce R3 — Claude feedback corrections
 
-This branch contains the latest eVoyce mockup, 104-feature catalog, roadmap, and review instructions. R2 includes the Roundz-inspired employee experience expansion. It supersedes the earlier R1 review ZIP for design review.
+This corrective snapshot addresses Claude’s CL-001–021 findings and updates the mockup, the existing **104-feature catalog**, its matching backlog, specifications and roadmap gates.
 
-## Open the mockup
+Branch: `codex/evoyce-claude-fixes`, based on frozen R2 commit `523a0cbd38e654e7db9a6e087b3e5dca24036229`. [R2 remains unchanged](https://github.com/bamzeez/Roundz/tree/codex/evoyce-design-review) for Antigravity’s independent review. R3 here is a design snapshot label; roadmap delivery waves retain their own R0–R5 labels.
 
-Download/clone this branch and open [mockup/evoyce.html](mockup/evoyce.html) in a current browser. GitHub's file viewer shows HTML source; it does not execute the application. No npm install, backend, or external icon service is required.
+## Open and review
 
-If your browser requires a local server, run this from the repository root:
+Open [mockup/evoyce.html](mockup/evoyce.html) after downloading/cloning this branch. GitHub displays HTML source rather than executing it. No app installation, backend or icon-network dependency is needed. If needed, run `python -m http.server 8765 --directory design-review` from the repository root and open `http://localhost:8765/mockup/evoyce.html`.
 
-```sh
-python -m http.server 8765 --directory design-review
-```
+The app is inside an iframe, with a 390 × 844 phone adapting to 320px and a separate PC administration/reporting preview. It starts as Alex in Employee mode. Preview as, Connection preview, call interruption and Mobile/Desktop controls outside the phone are reviewer tools. Use the same session while switching people; reload resets fictional data. No real audio, AI, messages, notifications, rewards or integrations occur.
 
-Then open `http://localhost:8765/mockup/evoyce.html`. The app is inside an iframe. The mobile product is 390 × 844 and adapts down to 320px. The Desktop administration preview expands into a PC workspace. Browser automation may need the iframe's content frame; measure the actual phone element rather than assuming its width matches the outer browser window.
+Read [finding dispositions](review/claude-disposition.md), the [workflow assurance contract](product/evoyce-workflow-assurance-spec.md), [catalog](product/evoyce-comprehensive-feature-catalog.md), [roadmap](product/evoyce-product-roadmap.md) and [updated walkthrough](product/evoyce-prototype-guide.md). The [backlog CSV](product/evoyce-feature-backlog.csv) uses the same 104 IDs. [Editable source](mockup/evoyce.fragment.html) excludes the standalone export’s bundled icon library.
 
-The mockup starts as Alex Chen in Employee mode, Community → Challenges. Leaders can switch presentation modes through the phone drawer. **Preview as**, **Connection preview**, **Preview a call interruption**, and the Mobile/Desktop buttons outside the phone are review controls, not proposed end-user navigation. An interruption preview pauses simulated capture; it does not place/detect a real call. The connection control only demonstrates pending/sync behavior for the new employee forms.
+## Focused walkthrough
 
-Reload to reset fictional in-memory records. Keep the same browser session while switching people within a multi-person workflow. No real audio, notifications, purchases, or patient/employee integrations occur.
+1. **Clinical scope:** preview Mark, switch to Manager, complete a patient conversation, then preview Morgan/Sam. The patient source is absent from their recent rounds and cannot be opened through issues/timelines.
+2. **Drafts:** as Mark, open Jamie and write notes; open Morgan and write different notes. Rounds lists independent drafts. Repeat with Patient A/B. Resuming restores the matching person and guide.
+3. **Rounding:** completion requires a reviewed summary and configured core topics. Record an unavailable/asleep/declined/interpreter-needed attempt with a revisit note to save work without cadence credit. Captured appreciation requires reviewed text and honors Jamie’s private preference.
+4. **Delegated task:** preview Sam → My actions → A201. Accept, submit evidence, then preview the named verifier to return with a reason or verify. Delegation does not reveal the clinical source. Coordinators can arrange owner/verifier coverage.
+5. **Operational issue:** Alex submits an issue for IT Support. Morgan receives intake in Inbox/Today and assigns a bounded task. Owner acceptance, evidence and independent verification drive shared status. PC issues are read-only views of those same records.
+6. **Private case:** a rounding draft can open reviewed restricted intake with copied-source confirmation. Request identity masking and manager bypass; preview the eligible independent case handlers. Use secure messages and bounded task creation. Changing findings resets approval; reopening preserves the earlier cycle and requires new checks.
+7. **Improve:** propose to CH104, select an independent assessor, clarify/resubmit if needed, then pilot a higher-is-better measure from 6 to 9. Retain a failed result before another test. Extend/end an unsuccessful pilot or proceed through implementation and independent verification. Author updates do not earn collaboration bonuses.
+8. **Huddles:** escalate as Mark; a different receiving facilitator accepts with owner and decision. Record decisions before closure; prepare next shift to link original unresolved actions. Staff readbacks remain separate from resolution.
+9. **Feedback:** receiving lead acknowledges first, writes a separate sanitized theme, previews and confirms the exact organization-visible copy. Trends require distinct colleagues in the calendar month. Approved nominees receive their result; recognition privacy is rechecked in public views.
+10. **Offline:** recognition/feedback/nominations can queue, then explicitly sync once with updated receipts. Other shared writes require reconnection. This is an in-memory simulation, not secure durable offline storage.
 
-## Read in this order
+PC Experience policies configures independent reviewer pools, PX/HR fallback teams and unknown-department intake ownership; existing location/people/prompt/cadence, reward and content administration remains available. All operational work stays on phones.
 
-1. [Confirmed baseline and sample-policy boundaries](product/product-baseline.md).
-2. [Feature catalog](product/evoyce-comprehensive-feature-catalog.md) and [roadmap](product/evoyce-product-roadmap.md).
-3. [Employee experience specification](product/evoyce-employee-experience-spec.md) and [participation/rewards specification](product/evoyce-employee-participation-spec.md).
-4. [Walkthrough guide](product/evoyce-prototype-guide.md).
-5. [24 shared scenarios](review/task-scenarios.md), [findings format](review/findings-template.md), and [scorecard](review/scorecard.csv).
+## Evidence and limits
 
-The [backlog CSV](product/evoyce-feature-backlog.csv) uses the same 104 feature IDs. [Source fragment](mockup/evoyce.fragment.html) is supplied for targeted inspection; open the complete HTML for execution. Avoid pasting the standalone export's bundled icon code into an LLM context. Start with the docs and browser evidence, then inspect source selectively.
+[Validation notes](validation/local-checks.md), [regression results](validation/regression-results.json), [UI results](validation/ui-results.json) and [snapshot](validation/snapshot.json) identify the tested artifact and boundaries. Source includes 45 phone sections (two hidden compatibility shells) and 17 PC sections. Browser checks do not establish Android/iOS readiness, screen-reader conformance, secure anonymity, authentication, server authorization, immutable audit, real delivery or integration correctness. Those remain roadmap gates.
 
-## Independent reviews
-
-- [Claude: workflow completeness](prompts/claude-workflows.md).
-- [Google Antigravity: mobile interaction and usability](prompts/antigravity-mobile-usability.md).
-
-Both reviewers use this same snapshot, scenarios, severity rubric, and findings format. Keep their initial reviews independent. The role split is a review strategy, not a claim about inherent model capabilities. These are read-only reviews; mutate only the fictional app session to exercise workflows. Do not edit product files, commit/push changes, submit issues/PRs, contact people, or invoke real operational systems. Local report/screenshot artifacts are permitted.
-
-Return the reports as `claude-review.md` and `antigravity-review.md`, with finding IDs `CL-001…` and `AG-001…`. Record the reviewed branch/commit. Then use the [synthesis prompt](prompts/synthesis.md) to compare, deduplicate, and prioritize the findings. Agreement alone does not establish a defect; prefer reproducible user impact.
-
-## Product boundary
-
-Every operational workflow belongs on Android/iOS phones: rounding, cases, safety huddles, actions, contributions, nominations, review/approval, and rewards. The PC portal handles administration, content/policies, configuration, and reporting. Patient rounding is patient experience/service recovery, not clinical assessment/documentation.
-
-This package is a browser design prototype, not a deployable native Android/iOS build or a production implementation. It contains 45 mobile sections (two are hidden legacy compatibility shells) and 17 PC sections. Authentication/server authorization, durable data/audit, actual recording/AI, EHR/HRIS, OS push/deep links, production offline storage, and reward delivery remain roadmap work. Do not count those known boundaries as newly discovered prototype UI bugs; do flag misleading completion/privacy/delivery claims or missing states that prevent useful review.
-
-## Snapshot and export notes
-
-[Snapshot manifest](validation/snapshot.json) records source identity, file hashes, screen inventory, and export adaptations. [Validation notes](validation/local-checks.md) distinguish earlier source checks from checks performed on this standalone export. Local browser checks do not replace actual Android/iOS, assistive-technology, privacy/security, or user testing.
-
-The export uses locally bundled Lucide icons, native supplementary hover titles, and a clean initial state on reload. Host-only design controls are absent; product controls remain. No automatic cross-session restoration is claimed. All people, patients, outcomes, balances, policies, and dates in the demonstration are fictional or illustrative. The demonstration reference date is October 30, 2026; it is not the package build date.
+Use [R3 follow-up review instructions](prompts/claude-workflows.md) for corrective verification. Antigravity’s original review stays on R2; [review instructions](prompts/antigravity-mobile-usability.md) explain the separation. Do not overwrite independent findings or treat these author-run checks as reviewer approval.

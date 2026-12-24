@@ -1,5 +1,9 @@
 # eVoyce employee experience expansion
 
+## R3 correction contract
+
+Read the [workflow assurance specification](evoyce-workflow-assurance-spec.md) for the current draft keys, independent handling, review cycles, completion floor, directional experiments, distinct-colleague threshold, publication approval and offline behavior. These rules supersede looser prototype behavior described in the earlier walkthrough. The catalog remains 104 IDs, with 45 phone sections and 17 PC sections. R2 stays frozen for Antigravity; R3 is the corrective design branch.
+
 ## Product direction
 
 Extend the existing rounding-to-improvement platform with a useful everyday employee experience: know your team, discover work needing your input, recognize a contribution, give constructive feedback to another department, learn from improvements, and see what happened next. These concepts draw on the read-only review of [bamzeez/Roundz](https://github.com/bamzeez/Roundz/tree/5010ac7124bd21e53b776ee42d8c3ecb5ba3de3b). They complement the existing [participation specification](evoyce-employee-participation-spec.md), not replace its proposal, pilot, verification, or reward controls.
@@ -74,7 +78,7 @@ Reports distinguish verified team improvements, open challenges, adequately size
 
 Typing, per-prompt dictation, and listening use the same session and the same configured relationship-specific guide. Dictation can add to the current answer without replacing earlier typing. Prompts keep manual coverage, numbering, and compact controls. Review remains mandatory before any action is routed; a conversation save and successful follow-up routing have distinct receipts.
 
-Outside-phone preview controls simulate offline status for the new recognition/feedback/nomination forms and a call interruption. Offline submissions remain pending on the phone and award no points or server receipt. Reconnect and explicitly sync; an idempotency key prevents duplicate creation. Lesson answers remain local until online completion. Review/acknowledgment/publication actions require reconnection. The old prototype workflows are not retroactively a complete offline system.
+Outside-phone preview controls simulate offline status for the new recognition/feedback/nomination forms and a call interruption. Offline submissions remain pending on the phone and award no points or server receipt. Reconnect and explicitly sync; an idempotency key prevents duplicate creation. Lesson answers remain local until online completion. Review/acknowledgment/publication actions require reconnection. Other shared operational writes are blocked while offline, with drafts retained. The prototype is still not a durable offline system.
 
 All drafts, preferences, messages, and records remain in memory and reset on reload. Production must add approved encrypted draft storage, retention/expiry, access revocation, retry/conflict handling, recording interruption recovery, native keyboard/safe areas, Android Back and iOS navigation, actual notifications, and install/distribution controls. Never claim durable offline operation or Android/iOS deployment from this browser prototype.
 

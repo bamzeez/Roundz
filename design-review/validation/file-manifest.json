@@ -7,87 +7,99 @@
   },
   {
     "path": "design-review/mockup/evoyce.fragment.html",
-    "bytes": 584675,
-    "sha256": "39312b0911dec955223799de62174cfbc785da8a0d07d8afcb6749a266e17bc5",
-    "gitBlobSha": "8034742ed3f4946bb0f03ecbaf249b744e467b5c"
+    "bytes": 667438,
+    "sha256": "540d0e101fc7c94a7fee7f60f5361de8984f86b45bdaa414f6d0efac2e35f67b",
+    "gitBlobSha": "fbf9454a59e0b6a9b412c558279cb19b6c18376a"
   },
   {
     "path": "design-review/mockup/evoyce.html",
-    "bytes": 1363111,
-    "sha256": "990d65d9c7db959f6c4e2365dc1ef0a4e5a9b2639da5600e1247b612534e00e9",
-    "gitBlobSha": "86a06446f3556b717d28b8d3e1605e1a9c5cb28d"
+    "bytes": 1456890,
+    "sha256": "0865dfd7fff6befe64f4e7d6b26379c3fc1e300f7867284b9f0068131a4dd24c",
+    "gitBlobSha": "ae539316870ea38287b7953daeec516508b723f9"
   },
   {
     "path": "design-review/product/evoyce-comprehensive-feature-catalog.md",
-    "bytes": 37239,
-    "sha256": "0afcb0d18530fb3ed925785ec62111825668606a5668c10bde9f0d931d831729",
-    "gitBlobSha": "468e765f92eaaee2d7d8389b06b40f208f3103e3"
+    "bytes": 40780,
+    "sha256": "5e51d9f0aee8b6839203aee320621c376a1cc094eccb349309bf7b85adff5ce6",
+    "gitBlobSha": "90da66e60321dedd6a03b7dc1a23a4a20cd80e8c"
   },
   {
     "path": "design-review/product/evoyce-employee-experience-spec.md",
-    "bytes": 15786,
-    "sha256": "096120b2502c16a8aae579cc22ea2047c35082150a50a20c6b2d7af3f973f820",
-    "gitBlobSha": "23f52221d68274d01b3d726d1f05342ee010420c"
+    "bytes": 16460,
+    "sha256": "182a6a39739502fdaeb5d375fec93d52f931cb7820699814f7c5e5606cd2b425",
+    "gitBlobSha": "51c0d65fcd898e0bfe1574c520ea89d0b0914ba4"
   },
   {
     "path": "design-review/product/evoyce-employee-participation-spec.md",
-    "bytes": 13885,
-    "sha256": "3588da3fe7994ffebab826d1db897a52b981b7d21c62223a290dc98236bfed92",
-    "gitBlobSha": "4c80be33d2a9c478298965543cab5597dc9c3898"
+    "bytes": 14408,
+    "sha256": "5a369b25120bfc3ce7b30fde271fee2b10bbab326e9922c6d2344e669231dbb2",
+    "gitBlobSha": "a456140bd5cb055720afbfee8bafb01de9f9fee8"
   },
   {
     "path": "design-review/product/evoyce-feature-backlog.csv",
-    "bytes": 24651,
-    "sha256": "03ff935f1a7c20e68f0ac77670dc0abcde22fda538bf289a60b82d698497d08c",
-    "gitBlobSha": "5ae810682bd6c83c0f8899d45ca79f04757806f3"
+    "bytes": 27571,
+    "sha256": "d8920a34541626491fb7ec627b192e441685e45f6fa86d0c8790d308f77a4e06",
+    "gitBlobSha": "34d99a74a4d6522192d8bfe95236d5f64c82acb0"
   },
   {
     "path": "design-review/product/evoyce-product-roadmap.md",
-    "bytes": 27109,
-    "sha256": "2dc123b0d7ea810af47e3fb319c1903a361a142d6c5c9bae755e9ed47ab765e2",
-    "gitBlobSha": "1ae2095b87591f40f1ef611bd77b6501402f69af"
+    "bytes": 30861,
+    "sha256": "db60c7f52709c342f737c88e0d21e1f04162e8c3f12efc132e010d69335a1180",
+    "gitBlobSha": "5a85c6409bd475bcf6149d4c6d4055ff601db350"
   },
   {
     "path": "design-review/product/evoyce-prototype-guide.md",
-    "bytes": 16181,
-    "sha256": "73c1a9bff8413da6cb785d18369ec16be494a5767ec8fe96fd7a5aceaa4b9d46",
-    "gitBlobSha": "1e5abac61482e5f1863171e44845a64c577b6fee"
+    "bytes": 16687,
+    "sha256": "059cb30d83334cf4b1621b6dc989b476e6da70f3f546ab91397c3d439294ba29",
+    "gitBlobSha": "86ee45aa35d0af5c037cd31d070f7ff92c57e5bf"
+  },
+  {
+    "path": "design-review/product/evoyce-workflow-assurance-spec.md",
+    "bytes": 10549,
+    "sha256": "48286e9d5b450b5ac15ed657c6a833b453b6ba6b071b3b1b86115c59d7d168f8",
+    "gitBlobSha": "7da69c834669391776ca89d0415deb4c7782ac71"
   },
   {
     "path": "design-review/product/product-baseline.md",
-    "bytes": 8465,
-    "sha256": "7f8865e2c7152a594f4cf345539f505b7b26d4225fc66e8432f0c2416d231d35",
-    "gitBlobSha": "3245d3dd75361690369b4f41535f0867e4d90fbc"
+    "bytes": 8984,
+    "sha256": "7e6fe87537da65607d23f9b59ec1b2e02e4604855fb979f3a483af5653833a37",
+    "gitBlobSha": "6044c378ba9fb5218664f9a8e0ab46ef588ad009"
   },
   {
     "path": "design-review/prompts/antigravity-mobile-usability.md",
-    "bytes": 4528,
-    "sha256": "5e48553dea384274922efbb45d60143d2cee9ea54caea019768a3fd4ffa66688",
-    "gitBlobSha": "21c124c532620652d64cd88e2b2b4d8637e832cb"
+    "bytes": 1262,
+    "sha256": "d257ff8888ae930874036884aae0d5cfbc2f9b94c17914eef95ae23f576a0bba",
+    "gitBlobSha": "20e028e04b1f825111d9121c4a7db0d94a5f588c"
   },
   {
     "path": "design-review/prompts/claude-workflows.md",
-    "bytes": 3870,
-    "sha256": "2d8a9241a11b2c28123cd8ba862807e4431219d7b8a2162d838000020b696dc1",
-    "gitBlobSha": "9b589ca510ca8f8b8c49ca37708fd5ec2b81f871"
+    "bytes": 1985,
+    "sha256": "45405bfa89f85435724b2a4a500b696a3564c36f7e39c0fa8024ed771f85a9ea",
+    "gitBlobSha": "98c60f0b011226259363f2460a96ce58236ed002"
   },
   {
     "path": "design-review/prompts/synthesis.md",
-    "bytes": 1680,
-    "sha256": "5007e4a2879653895205fd4ba84386e345de0cbe46774d01e7401e50aba50847",
-    "gitBlobSha": "41008f4de6f97588f703fd7dc7a71fa85448dc04"
+    "bytes": 1949,
+    "sha256": "050926e320cc300d7ff0f2a529b0825300cc37e0c433cebc79196ad67fa2908b",
+    "gitBlobSha": "4d10c243ea0c29096a3cc77b7ec3e0f05995eec2"
   },
   {
     "path": "design-review/README.md",
-    "bytes": 5444,
-    "sha256": "b46e022617f5d9c8d5cf69157d560cb2388f61f0e0bd5ba79c80a77b63d5008e",
-    "gitBlobSha": "4ecd51ce5704c4f0664f202bcfe5879a0e21268f"
+    "bytes": 5674,
+    "sha256": "9f66cb357909c41ae4ddd68b93ea4b44491b697bc6cc381991a3421f6cf5f955",
+    "gitBlobSha": "49dc6a3e3a2c3592669461358f1dbc9a80a5a39c"
+  },
+  {
+    "path": "design-review/review/claude-disposition.md",
+    "bytes": 7090,
+    "sha256": "f7205cc8ce614487b16d7c4c3ac8185d8cd5df48d4e8e4091906f5b598ca4dbf",
+    "gitBlobSha": "0f0fb36009d84bbed18b25abee69e622ff0197fe"
   },
   {
     "path": "design-review/review/findings-template.md",
-    "bytes": 3674,
-    "sha256": "641a7e40663ce0f58ed1d70664caaa928c8933e4852b3eb91c0c91a5bee485bf",
-    "gitBlobSha": "572864b0c09b3d51b00fe14f49fe80e73584fae7"
+    "bytes": 3943,
+    "sha256": "3fb44074883f7dd326e785b6e1bc7c1adf36601c9fce88a0c945101a9a21b999",
+    "gitBlobSha": "b06a61517caaeff756a0a39eea7fbdab14380692"
   },
   {
     "path": "design-review/review/scorecard.csv",
@@ -102,21 +114,63 @@
     "gitBlobSha": "931c28a63b89d907350f71c0e68daba36bdaf0c5"
   },
   {
-    "path": "design-review/validation/local-checks.md",
-    "bytes": 4757,
-    "sha256": "5c2ca4b7914a1635130727386f789980cbae3ae044d014a8b5a3a565fab3cec7",
-    "gitBlobSha": "5e5d3e1500b81ece09d441687b062b89fa298f71"
+    "path": "design-review/validation/listening-checks.cjs",
+    "bytes": 2494,
+    "sha256": "66c743691d2cdf267aeb0ba9bf0a6e778d946714ed3ee8ecec01771a7b4f75ee",
+    "gitBlobSha": "eb4da743373b194531e617b882aa57ed17f9b582"
   },
   {
-    "path": "design-review/validation/portable-checks.json",
-    "bytes": 2325,
-    "sha256": "88759244706f15e2f3c804fe0eee6f71767b174a331e8a4ffb1c110bcb2e1c3b",
-    "gitBlobSha": "a3afdf5c81f94fa2156113b1ddf99f3ef7c99999"
+    "path": "design-review/validation/listening-results.json",
+    "bytes": 116,
+    "sha256": "5621a2cbe8f578ee5726a2dfd17c48b67b451ac28fad4e7866c6bbbb3514c6fd",
+    "gitBlobSha": "743bc93667d21997b8c7d5fed5476d75d6cd8c2e"
+  },
+  {
+    "path": "design-review/validation/local-checks.md",
+    "bytes": 2940,
+    "sha256": "4434803f59450190e5deb0168492bcb8ff1d5dea1dfcfa62aaab7f97ff978d14",
+    "gitBlobSha": "e4218596704ef8f7b71c5d7eb694aa37ff97d7a0"
+  },
+  {
+    "path": "design-review/validation/regression-results.json",
+    "bytes": 4874,
+    "sha256": "d56fafb6a2cd1a8e927a30db0d9f8f3328f1e959325eec09b98a7d2ca3141570",
+    "gitBlobSha": "10e09c490dc07acf98039a3b8fc11ca7965cf555"
+  },
+  {
+    "path": "design-review/validation/regression.cjs",
+    "bytes": 19245,
+    "sha256": "59fee6606d2bf16b448afec03c78952cf2d2ed5ed11cae623724f3be01a24762",
+    "gitBlobSha": "aabde337cdb693d9325dc77758e3514cbce0fbf9"
   },
   {
     "path": "design-review/validation/snapshot.json",
-    "bytes": 2098,
-    "sha256": "ca001f340f861975c0973679f9a1cc19c16638c35689ce40c3896784c938a86e",
-    "gitBlobSha": "214d6181978b3d578aa3883e96595fd5a3eb6229"
+    "bytes": 2682,
+    "sha256": "be0ec00f5582d4207f9dfb6c23c25373e665c87c21142770e1326f0557916f18",
+    "gitBlobSha": "b3a179b5b85038bc50f6d6c56553100e4f73fcfb"
+  },
+  {
+    "path": "design-review/validation/supplemental-checks.cjs",
+    "bytes": 4901,
+    "sha256": "8ffbb33c34278cc74a1e96b919723aa0b17fc5fcf74f14295107a300990fcc3c",
+    "gitBlobSha": "fb165229a82fd52e6f2fbc2b51bf9f9037f7cca1"
+  },
+  {
+    "path": "design-review/validation/supplemental-results.json",
+    "bytes": 285,
+    "sha256": "6b949cb81955d9963a4c365a31c3f6b2c98671f2b10b2eeebe9de212eb703f91",
+    "gitBlobSha": "f8c92edd3fc83d4531b9b78e6c75a4d8500b7557"
+  },
+  {
+    "path": "design-review/validation/ui-checks.cjs",
+    "bytes": 4699,
+    "sha256": "45b6c2b5f8839a30ab6a5d337af1826dd14544ab17a4f214d333da757f9d6519",
+    "gitBlobSha": "7b9746581e0162a0c1a2ce97ef034019842e6fcc"
+  },
+  {
+    "path": "design-review/validation/ui-results.json",
+    "bytes": 416,
+    "sha256": "05aab39bd60457ea350a579e3408818ddb64d680434b07aef24cd78978d6182d",
+    "gitBlobSha": "573f0626e252431be3736d34d62721b1462ac30a"
   }
 ]
