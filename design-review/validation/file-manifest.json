@@ -1,0 +1,122 @@
+[
+  {
+    "path": "design-review/licenses/lucide-ISC.txt",
+    "bytes": 3208,
+    "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "gitBlobSha": "718bb3f0e44153809972abed31839375804bf652"
+  },
+  {
+    "path": "design-review/mockup/evoyce.fragment.html",
+    "bytes": 584675,
+    "sha256": "39312b0911dec955223799de62174cfbc785da8a0d07d8afcb6749a266e17bc5",
+    "gitBlobSha": "8034742ed3f4946bb0f03ecbaf249b744e467b5c"
+  },
+  {
+    "path": "design-review/mockup/evoyce.html",
+    "bytes": 1363111,
+    "sha256": "990d65d9c7db959f6c4e2365dc1ef0a4e5a9b2639da5600e1247b612534e00e9",
+    "gitBlobSha": "86a06446f3556b717d28b8d3e1605e1a9c5cb28d"
+  },
+  {
+    "path": "design-review/product/evoyce-comprehensive-feature-catalog.md",
+    "bytes": 37239,
+    "sha256": "0afcb0d18530fb3ed925785ec62111825668606a5668c10bde9f0d931d831729",
+    "gitBlobSha": "468e765f92eaaee2d7d8389b06b40f208f3103e3"
+  },
+  {
+    "path": "design-review/product/evoyce-employee-experience-spec.md",
+    "bytes": 15786,
+    "sha256": "096120b2502c16a8aae579cc22ea2047c35082150a50a20c6b2d7af3f973f820",
+    "gitBlobSha": "23f52221d68274d01b3d726d1f05342ee010420c"
+  },
+  {
+    "path": "design-review/product/evoyce-employee-participation-spec.md",
+    "bytes": 13885,
+    "sha256": "3588da3fe7994ffebab826d1db897a52b981b7d21c62223a290dc98236bfed92",
+    "gitBlobSha": "4c80be33d2a9c478298965543cab5597dc9c3898"
+  },
+  {
+    "path": "design-review/product/evoyce-feature-backlog.csv",
+    "bytes": 24651,
+    "sha256": "03ff935f1a7c20e68f0ac77670dc0abcde22fda538bf289a60b82d698497d08c",
+    "gitBlobSha": "5ae810682bd6c83c0f8899d45ca79f04757806f3"
+  },
+  {
+    "path": "design-review/product/evoyce-product-roadmap.md",
+    "bytes": 27109,
+    "sha256": "2dc123b0d7ea810af47e3fb319c1903a361a142d6c5c9bae755e9ed47ab765e2",
+    "gitBlobSha": "1ae2095b87591f40f1ef611bd77b6501402f69af"
+  },
+  {
+    "path": "design-review/product/evoyce-prototype-guide.md",
+    "bytes": 16181,
+    "sha256": "73c1a9bff8413da6cb785d18369ec16be494a5767ec8fe96fd7a5aceaa4b9d46",
+    "gitBlobSha": "1e5abac61482e5f1863171e44845a64c577b6fee"
+  },
+  {
+    "path": "design-review/product/product-baseline.md",
+    "bytes": 8465,
+    "sha256": "7f8865e2c7152a594f4cf345539f505b7b26d4225fc66e8432f0c2416d231d35",
+    "gitBlobSha": "3245d3dd75361690369b4f41535f0867e4d90fbc"
+  },
+  {
+    "path": "design-review/prompts/antigravity-mobile-usability.md",
+    "bytes": 4528,
+    "sha256": "5e48553dea384274922efbb45d60143d2cee9ea54caea019768a3fd4ffa66688",
+    "gitBlobSha": "21c124c532620652d64cd88e2b2b4d8637e832cb"
+  },
+  {
+    "path": "design-review/prompts/claude-workflows.md",
+    "bytes": 3870,
+    "sha256": "2d8a9241a11b2c28123cd8ba862807e4431219d7b8a2162d838000020b696dc1",
+    "gitBlobSha": "9b589ca510ca8f8b8c49ca37708fd5ec2b81f871"
+  },
+  {
+    "path": "design-review/prompts/synthesis.md",
+    "bytes": 1680,
+    "sha256": "5007e4a2879653895205fd4ba84386e345de0cbe46774d01e7401e50aba50847",
+    "gitBlobSha": "41008f4de6f97588f703fd7dc7a71fa85448dc04"
+  },
+  {
+    "path": "design-review/README.md",
+    "bytes": 5444,
+    "sha256": "b46e022617f5d9c8d5cf69157d560cb2388f61f0e0bd5ba79c80a77b63d5008e",
+    "gitBlobSha": "4ecd51ce5704c4f0664f202bcfe5879a0e21268f"
+  },
+  {
+    "path": "design-review/review/findings-template.md",
+    "bytes": 3674,
+    "sha256": "641a7e40663ce0f58ed1d70664caaa928c8933e4852b3eb91c0c91a5bee485bf",
+    "gitBlobSha": "572864b0c09b3d51b00fe14f49fe80e73584fae7"
+  },
+  {
+    "path": "design-review/review/scorecard.csv",
+    "bytes": 1514,
+    "sha256": "ee405d49975434fbe95f9d24ae57dce53ec8a6abdb6d79f40b6e6004d820b64a",
+    "gitBlobSha": "6499cb3ee0b3dec02d88baf989916b9f5dabd178"
+  },
+  {
+    "path": "design-review/review/task-scenarios.md",
+    "bytes": 18814,
+    "sha256": "8ed4af30e8fe2a377f8204a46a943022b2b889674669b6fc570ffabe636efbe4",
+    "gitBlobSha": "931c28a63b89d907350f71c0e68daba36bdaf0c5"
+  },
+  {
+    "path": "design-review/validation/local-checks.md",
+    "bytes": 4757,
+    "sha256": "5c2ca4b7914a1635130727386f789980cbae3ae044d014a8b5a3a565fab3cec7",
+    "gitBlobSha": "5e5d3e1500b81ece09d441687b062b89fa298f71"
+  },
+  {
+    "path": "design-review/validation/portable-checks.json",
+    "bytes": 2325,
+    "sha256": "88759244706f15e2f3c804fe0eee6f71767b174a331e8a4ffb1c110bcb2e1c3b",
+    "gitBlobSha": "a3afdf5c81f94fa2156113b1ddf99f3ef7c99999"
+  },
+  {
+    "path": "design-review/validation/snapshot.json",
+    "bytes": 2098,
+    "sha256": "ca001f340f861975c0973679f9a1cc19c16638c35689ce40c3896784c938a86e",
+    "gitBlobSha": "214d6181978b3d578aa3883e96595fd5a3eb6229"
+  }
+]
