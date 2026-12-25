@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "eVoyce Demo",
+  "short_name": "eVoyce",
+  "description": "Mobile rounding, employee experience and follow-through with a persistent local demo workspace",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5fa",
+  "theme_color": "#5f43b8",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

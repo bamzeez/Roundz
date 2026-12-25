@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "name": "Saved ambient setting enables a complete manual patient-round path",
+      "status": "passed"
+    },
+    {
+      "name": "Disabled automatic routing persists and falls back to intake coordination",
+      "status": "passed"
+    },
+    {
+      "name": "Explicit guide drafts survive reload independently of the published guide",
+      "status": "passed"
+    },
+    {
+      "name": "Optional learning resumes at the saved question and awards once",
+      "status": "passed"
+    }
+  ]
+}

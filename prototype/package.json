@@ -1,0 +1,16 @@
+{
+  "name": "evoyce-functional-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile web prototype with a persistent local demo workspace and PC administration",
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node serve.cjs",
+    "test": "node --test tests/store.test.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:configuration": "node tests/configuration.cjs",
+    "test:regressions": "node tests/review-regressions.cjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright": "1.62.1" }
+}

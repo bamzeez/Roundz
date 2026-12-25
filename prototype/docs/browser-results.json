@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "name": "Phone geometry, compact drawer and persistent demo account",
+      "status": "passed",
+      "evidence": {
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "nativePhoneHeight": 844,
+        "actor": "E001"
+      }
+    },
+    {
+      "name": "Issue submission survives reload and routes to a different person",
+      "status": "passed",
+      "evidence": {
+        "id": "I2002",
+        "status": "Awaiting acceptance"
+      }
+    },
+    {
+      "name": "Current person, typed draft, guide and prompt state survive reload",
+      "status": "passed",
+      "evidence": {
+        "person": "Jamie Lee",
+        "persistedDrafts": 1
+      }
+    },
+    {
+      "name": "Browser Back and Forward preserve records and browsing context",
+      "status": "passed",
+      "evidence": {
+        "back": "my-team/work",
+        "forward": "CH101"
+      }
+    },
+    {
+      "name": "Completed round, patient-stay credit and recent history persist exactly once",
+      "status": "passed",
+      "evidence": {
+        "round": "R1001",
+        "rounds": 1,
+        "actions": 7,
+        "completions": 22
+      }
+    },
+    {
+      "name": "Private case review cycles and independent source access persist",
+      "status": "passed",
+      "evidence": {
+        "case": "G2001",
+        "conflictedManagerExcluded": true
+      }
+    },
+    {
+      "name": "Proposal, clarification and directional pilot evidence survive reload",
+      "status": "passed",
+      "evidence": {
+        "proposal": "IP401",
+        "direction": "increase",
+        "history": 1
+      }
+    },
+    {
+      "name": "Recognition, reward reservation and cancellation persist",
+      "status": "passed",
+      "evidence": {
+        "reserved": 100,
+        "returned": 100,
+        "pointsUnchanged": true
+      }
+    },
+    {
+      "name": "Offline employee queue is durable and syncs once",
+      "status": "passed",
+      "evidence": {
+        "queuedAcrossReload": true,
+        "sentRecords": 1
+      }
+    },
+    {
+      "name": "PC policies and employee imports persist and update mobile data",
+      "status": "passed",
+      "evidence": {
+        "teamPurposePersistent": true,
+        "csvImportPersistent": true
+      }
+    },
+    {
+      "name": "PC table export downloads actual current data",
+      "status": "passed",
+      "evidence": {
+        "filename": "evoyce-reports.csv",
+        "bytes": 209
+      }
+    },
+    {
+      "name": "Backup restore validates before replacement and reset requires confirmation",
+      "status": "passed",
+      "evidence": {
+        "invalidRejected": true,
+        "restoreConfirmed": true,
+        "resetConfirmed": true
+      }
+    },
+    {
+      "name": "Second tab cannot silently overwrite newly saved workspace data",
+      "status": "passed",
+      "evidence": {
+        "staleWriteBlocked": true,
+        "reloadedRecord": true
+      }
+    },
+    {
+      "name": "Installed app assets reopen offline after the first visit",
+      "status": "passed",
+      "evidence": {
+        "cachedAppReopened": true,
+        "offlineState": true
+      }
+    },
+    {
+      "name": "Dark mode and field typography remain usable",
+      "status": "passed",
+      "evidence": {
+        "visibleEditableFieldsAtLeast16px": true
+      }
+    }
+  ],
+  "passed": 15,
+  "failed": 0
+}
