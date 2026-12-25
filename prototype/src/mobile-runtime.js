@@ -5,6 +5,7 @@ const protoCurrentUser=()=>PS.users[opsActor()]||(PS.users[opsActor()]={state:{}
 function protoFormKey(){return S.screen+'|'+(S.currentIssue||'')+'|'+(S.opsCaseId||'')+'|'+(S.cpProposal||'')+'|'+(S.sessionKey||'');}
 function protoRemember(){
  if(!PS.ready||PS.restoring||S.cpBooting)return;
+ S.screenScroll??={};S.screenScroll[scrollKey(S.screen)]=q('.em-main').scrollTop;
  fxSnapshot();
  const user=protoCurrentUser();user.state={};for(const key of protoFields)if(S[key]!==undefined)user.state[key]=EvoycePersistence.clean(S[key]);
  const fields={};for(const el of qa('[data-em-screen="'+S.screen+'"] input,[data-em-screen="'+S.screen+'"] select,[data-em-screen="'+S.screen+'"] textarea'))if(el.id&&el.type!=='file'&&!el.disabled&&el.getClientRects().length)fields[el.id]=el.type==='checkbox'?el.checked:el.value;
@@ -33,10 +34,11 @@ function protoRestoreUser(id){
  const saved=PS.users[id]?.state;
  if(!saved){mode(cpLeader(id)?'manager':'employee',false);if(!cpLeader(id))feed('challenges',false);return;}
  for(const key of protoFields)if(saved[key]!==undefined)S[key]=structuredClone(saved[key]);
+ if(saved.feed)feed(saved.feed,false);
  if(!cpLeader(id))S.mode='employee';S.paused=true;S.rzDictating=false;S.navLock=false;
  q('#em-mode').checked=S.mode==='manager';
  if(S.sessionKey&&FX.drafts[id+'|'+S.sessionKey])fxRestore(id+'|'+S.sessionKey,false);
- protoNavigate(S.screen||'feed');protoRestoreFields();if(S.screen==='review')validateReview();
+ protoNavigate(S.screen||'feed');protoRestoreFields();if(S.screen==='review')validateReview();S.screenScroll=structuredClone(saved.screenScroll||{});q('.em-main').scrollTop=S.screenScroll?.[scrollKey(S.screen)]||0;
 }
 const protoPreviousPreview=cpPreview;
 cpPreview=function(id){
@@ -58,6 +60,7 @@ root.addEventListener('pointerdown',e=>{if(e.target.closest('button,a,summary'))
 q('.em-main').addEventListener('scroll',()=>PS.schedule(),{passive:true});
 window.addEventListener('pagehide',()=>{pauseCapture();PS.flush();});document.addEventListener('visibilitychange',()=>{if(document.hidden){pauseCapture();PS.flush();}});
 window.evDemoApp={state:S,navigate:protoNavigate,chooseAccount:cpPreview,setMode:mode,flush:()=>PS.flush(),restoreDraft:key=>fxRestore(key,true),capture:protoRemember,refresh:()=>{navState();syncIssues();fxAllowedHistory();},isLeader:cpLeader,closeMenu,home:()=>show(S.mode==='manager'?'today':'feed'),pause:pauseCapture};
+window.evDemoApp.restoreScroll=()=>{const key=scrollKey(S.screen),saved=PS.users[opsActor()]?.state?.screenScroll?.[key];if(Number.isFinite(saved)){S.screenScroll??={};S.screenScroll[key]=saved;}q('.em-main').scrollTop=S.screenScroll?.[key]||0;};
 Object.assign(window.evReviewHarness,{preview:cpPreview,mode,show,navigate:protoNavigate});
 PS.restoring=true;S.cpBooting=true;const protoInitialActor=PS.actor();cpPreview(RC.employees.some(e=>e.active&&e.id===protoInitialActor)?protoInitialActor:'E005');S.cpBooting=false;PS.restoring=false;updateScores();navState();
 const protoRoutingSubmit=FX.submitIssue;FX.submitIssue=function(values,actor){const route=values.department==='IT Support'?'technology':values.department==='Facilities'?'facilities':values.department==='Patient experience'?'patientExperience':'';const disabled=route&&!RC.routingSettings[route],result=protoRoutingSubmit(disabled?{...values,department:''}:values,actor);if(disabled&&result.issue){result.issue.requestedDepartment=values.department;result.issue.team='Intake coordination';result.issue.update='Received · Automatic department routing is paused; intake coordinator will assign.';FX.emit();}return result;};

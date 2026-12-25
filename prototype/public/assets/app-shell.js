@@ -67,6 +67,7 @@
   if(P.initialError)toast(P.initialError);
   connectivity();
   if(location.hash)route();else{view(false);history.replaceState({evDemo:true,seq:0,actor:C.leaderId},'',mobileRoute());updateBack();}
+  A.restoreScroll();
   $('#app-loading').hidden=true;document.body.dataset.ready='true';
   window.lucide?.createIcons({attrs:{width:16,height:16}});
   const observer=new MutationObserver(()=>{all('[data-tooltip]').forEach(el=>{if(el.title!==el.dataset.tooltip)el.title=el.dataset.tooltip;});});observer.observe(document.body,{childList:true,subtree:true});
